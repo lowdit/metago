@@ -1,6 +1,9 @@
-# MetaGo — note de réflexion
+# MetaGo — note de réflexion archivée
 
-> **Statut :** cadrage exploratoire. Ce document propose une direction produit et une première architecture ; il ne décrit pas encore une implémentation existante.
+> **Statut : archivé le 2026-11-02.** Ce document conserve une direction produit
+> exploratoire ; il ne décrit pas une implémentation existante. Reprendre
+> seulement lorsqu'un contrat d'export Frago est stable et qu'un cas réel de
+> composition multi-sources exige cette couche.
 
 ## L’idée en une phrase
 
@@ -28,7 +31,7 @@ Les règles de calcul propres à un référentiel, comme une consolidation RGESN
 
 Frago sait produire différents types d’audit et de sortie. Il expose notamment des données d’accessibilité, d’écoconception, de performance et de recommandations. Les référentiels cités pour ce projet — RGAA, RAAM, RAPDF et RGESN — doivent rester des identifiants distincts, associés chacun à un périmètre explicite. MetaGo ne doit pas déduire le type de support à partir du seul référentiel. Ces données ne sont pas toutes du même type et ne doivent pas être forcées dans une structure universelle contenant un unique champ « score ».
 
-Dans le dépôt Frago consulté, l’export racine **index.json** présente l’organisme, les services et des résumés d’audit. La partie accessibilité de cet export est toutefois rangée sous une clé **rgaa**. Le prototype **fragobservatoire** reprend cette forme avec des chemins tels que *audits.accessibility.rgaa*. Cette forme est utile pour l’exemple existant, mais trop spécialisée pour fédérer proprement tous les types d’audit de Frago.
+Dans le dépôt Frago consulté, l’export racine **index.json** présente l’organisme, les services et des résumés d’audit. La partie accessibilité de cet export est toutefois rangée sous une clé **rgaa**. Le prototype **work-fragobservatoire** reprend cette forme avec des chemins tels que *audits.accessibility.rgaa*. Cette forme est utile pour l’exemple existant, mais trop spécialisée pour fédérer proprement tous les types d’audit de Frago.
 
 Le RGESN rend cette limite particulièrement visible : une évaluation peut produire des états de critères, un score d’avancement, des éléments de déclaration et des indicateurs numériques. Ce sont des résultats liés, mais pas interchangeables.
 
